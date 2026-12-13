@@ -22,6 +22,7 @@ Services that give your code a connection to the Solana network.
 
 - [Alchemy](https://www.alchemy.com/solana) - Multi-chain node provider that includes Solana RPC alongside its data APIs and webhooks.
 - [Helius](https://www.helius.dev) - Solana-only provider with RPC, enhanced token and NFT APIs, webhooks and a priority fee estimation endpoint.
+- [Holosol](https://github.com/staccDOTsol/holosol-iaas) - Open-source Solana x402 v2 RPC gateway and validator fastboot script for mainnet genesis and HTTP Range-resumable snapshot downloads.
 - [Ironforge](https://www.ironforge.sanctum.so) - Management layer that sits in front of your existing RPC providers instead of being a provider itself.
 - [OrbitFlare](https://orbitflare.com) - Solana provider offering RPC, WebSocket and Yellowstone-compatible gRPC endpoints.
 - [QuickNode](https://www.quicknode.com/chains/solana) - Multi-chain node provider that offers Solana among dozens of networks, useful if you also need EVM endpoints from one vendor.
