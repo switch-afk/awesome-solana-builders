@@ -75,6 +75,7 @@ Services and frameworks for reading, streaming and querying on-chain data beyond
 
 Tools for creating, inspecting and managing tokens and for reading transactions.
 
+- [LASIIMOV Rug Check](https://lasiimov.com/developers) - Free HTTP API, no key, that scores the rug risk of a Solana token from its age, pool size, share of sells and top holders.
 - [Metaplex](https://www.metaplex.com/docs) - Standards and tooling for token metadata and NFTs on Solana, including compressed NFTs.
 - [mint-check](https://github.com/switch-afk/mint-check) - Command-line tool that checks a Solana token mint for red flags (by the maintainer).
 - [RugCheck](https://rugcheck.xyz) - Token scanner with an API that reports risks such as mint authority, freeze authority and holder concentration.
