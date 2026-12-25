@@ -75,6 +75,7 @@ Services and frameworks for reading, streaming and querying on-chain data beyond
 
 Tools for creating, inspecting and managing tokens and for reading transactions.
 
+- [Bitpont Swap](https://www.bitpont.com/swap/sol/usdc/) - Shows the wrapped SOL routing mint, USDC mint and token decimals for a Solana swap.
 - [Metaplex](https://www.metaplex.com/docs) - Standards and tooling for token metadata and NFTs on Solana, including compressed NFTs.
 - [mint-check](https://github.com/switch-afk/mint-check) - Command-line tool that checks a Solana token mint for red flags (by the maintainer).
 - [RugCheck](https://rugcheck.xyz) - Token scanner with an API that reports risks such as mint authority, freeze authority and holder concentration.
