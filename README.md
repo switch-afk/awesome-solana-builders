@@ -68,6 +68,7 @@ Services and frameworks for reading, streaming and querying on-chain data beyond
 - [Carbon](https://github.com/sevenlabs-hq/carbon) - Rust framework for building Solana indexers that connects data sources to program decoders and custom processors.
 - [DexScreener API](https://docs.dexscreener.com) - Public API for token pair, price and liquidity data across Solana DEXs.
 - [Dune](https://dune.com) - Platform for querying indexed Solana data with SQL and publishing the results as dashboards.
+- [R7Lab MCP](https://github.com/R7lab/r7lab-mcp-actors) - Hosted Streamable-HTTP MCP server and x402 v2 API providing Solana token safety verdicts, wallet audits, DeFi yield scans, and DEX trending pairs with a free no-key tier.
 - [Shipstern](https://github.com/solana-rpc/shipstern) - Rust framework that turns raw Yellowstone events into typed data through parsers and handlers, formerly called Yellowstone Vixen.
 - [Yellowstone gRPC](https://github.com/rpcpool/yellowstone-grpc) - Geyser plugin that streams real-time account and transaction updates from validators over gRPC.
 
